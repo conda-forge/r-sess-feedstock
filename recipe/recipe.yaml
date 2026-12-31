@@ -14,7 +14,7 @@ source:
   sha256: f9812a227ca75f28415e8705873f36636b74d7c5a7561f64f05cdc661bfcfb9a
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   script:
     - ${{ R }} --vanilla --no-echo -f ${{ RECIPE_DIR }}/stamp_sess.R
