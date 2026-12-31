@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "3.0.1"
+  version: "3.8.0"
 
 package:
   name: r-sess
@@ -11,7 +11,7 @@ source:
   # sess is developed inside the vscode-R repository and released with its
   # tags; it is not on CRAN.
   url: https://github.com/REditorSupport/vscode-R/archive/refs/tags/v${{ version }}.tar.gz
-  sha256: f9812a227ca75f28415e8705873f36636b74d7c5a7561f64f05cdc661bfcfb9a
+  sha256: fe5ab2a8be6518e1a4201ea864097b7619f7d0948d70b2888d432ce3eaef6009
 
 build:
   number: 0
